@@ -1,6 +1,6 @@
 [project]
 name = "vgi-prefect-worker"
-version = "0.2.0"
+version = "0.2.1"
 description = "Prefect 3 (Cloud and self-hosted) flows, runs, logs and deployments as SQL tables in DuckDB, via VGI."
 readme = "README.md"
 license = "0BSD"
